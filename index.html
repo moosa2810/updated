@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register For First Time</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="homeScreen">
+        <div class="top-buttons">
+            <button onclick="openScreen('loginScreen')">Login</button>
+            <button onclick="openScreen('signinScreen')">Sign In</button>
+            <button onclick="openScreen('signupScreen')">Sign Up</button>
+        </div>
+
+        <div class="center-text">Welcome To<br>REGISTER FOR FIRST TIME</div>
+        <div class="bottom-left">moosa2810.github.io/my-website/</div>
+        <div class="bottom-right"><button>Customize</button></div>
+    </div>
+
+    <div id="loginScreen" class="screen">
+        <div class="container">
+            <h1>Login</h1>
+
+            <input type="email" id="loginEmail" placeholder="Email">
+            <div class="error" id="loginEmailError"></div>
+
+            <input type="password" id="loginPassword" placeholder="Password">
+            <div class="error" id="loginPasswordError"></div>
+
+            <button onclick="validateLogin()">LOGIN</button>
+            <div class="back-btn" onclick="goHome()">← Back</div>
+        </div>
+    </div>
+
+    <div id="signinScreen" class="screen">
+        <div class="container">
+            <h1>Sign In</h1>
+
+            <input type="text" id="signinUsername" placeholder="User Name">
+            <div class="error" id="signinUsernameError"></div>
+
+            <input type="email" id="signinEmail" placeholder="Email">
+            <div class="error" id="signinEmailError"></div>
+
+            <input type="password" id="signinPassword" placeholder="Password">
+            <div class="error" id="signinPasswordError"></div>
+
+            <button onclick="validateSignin()">SIGN IN</button>
+            <div class="back-btn" onclick="goHome()">← Back</div>
+        </div>
+    </div>
+
+    <div id="signupScreen" class="screen">
+        <div class="container">
+            <h1>Sign Up</h1>
+
+            <input type="text" id="firstName" placeholder="First Name">
+            <div class="error" id="firstNameError"></div>
+
+            <input type="text" id="lastName" placeholder="Last Name">
+            <div class="error" id="lastNameError"></div>
+
+            <input type="text" id="signupUsername" placeholder="User Name">
+            <div class="error" id="signupUsernameError"></div>
+
+            <input type="email" id="signupEmail" placeholder="Email">
+            <div class="error" id="signupEmailError"></div>
+
+            <input type="password" id="signupPassword" placeholder="Password">
+            <div class="error" id="signupPasswordError"></div>
+
+            <button onclick="validateSignup()">SIGN UP</button>
+            <div class="back-btn" onclick="goHome()">← Back</div>
+        </div>
+    </div>
+    
+    <div class="ascreen">
+
+        <div id="successScreen" class="screen">
+            <div class="container">
+                <h1 id="successMessage"></h1>
+                <button onclick="goHome()">Go Home</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
